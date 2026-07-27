@@ -1044,18 +1044,18 @@ if (form) {
 }
 
 // ── CV BUTTONS ──
-// Replace YOUR_CV_LINK below with the raw GitHub link to your CV PDF once uploaded
-const CV_LINK = 'YOUR_CV_LINK';
-document.querySelectorAll('#cv-nav,#cv-about').forEach(b => {
-  b.addEventListener('click', e => {
+  
+const CV_LINK = 'https://raw.githubusercontent.com/novuyocarmalitan/Novuyocarmalita.github.io/main/NovuyoCarmalitaNdlovuCV.pdf';
+
+document.querySelectorAll('#cv-nav,#cv-about').forEach(button => {
+  button.addEventListener('click', e => {
     e.preventDefault();
-    if (CV_LINK === 'YOUR_CV_LINK') {
-      alert('CV link not set yet — upload your CV to GitHub and update the CV_LINK in the script.');
-    } else {
-      window.open(CV_LINK, '_blank');
-    }
+    window.open(CV_LINK, '_blank');
   });
 });
+
 </script>
 </body>
 </html>
+
+
